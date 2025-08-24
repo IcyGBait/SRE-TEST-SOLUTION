@@ -1,3 +1,11 @@
+# How to run
+
+run setup.sh
+
+# IMPORTANT
+
+Will clear out all running containers!
+
 # SRE Assignment - Full Stack Application with Monitoring
 
 A complete full-stack application demonstrating authentication, database integration, containerization, and real-time monitoring capabilities using Change Data Capture (CDC).
