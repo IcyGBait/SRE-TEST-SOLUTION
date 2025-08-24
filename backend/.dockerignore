@@ -1,0 +1,37 @@
+# Node modules (don't send local dependencies)
+node_modules
+npm-debug.log
+yarn-error.log
+
+# React build output
+build
+dist
+
+# Environment files (keep secrets out of Docker build)
+.env
+.env.local
+.env.*.local
+
+# Git files
+.git
+.gitignore
+
+# Docker files (optional)
+Dockerfile*
+.dockerignore
+
+# IDE / OS files
+.vscode
+.idea
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Optional: coverage reports, temp files
+coverage
+tmp
+temp

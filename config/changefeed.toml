@@ -1,0 +1,34 @@
+# TiCDC Changefeed Configuration
+# This configures which tables and events to capture
+
+[filter]
+# Capture changes from the sre_test database
+rules = ['sre_test.*']
+
+[sink]
+# Output format for Kafka messages
+protocol = "json"
+# Enable row-level changes
+enable-row-checksum = false
+
+[consistent]
+# Consistency level
+level = "none"
+storage = ""
+
+# Table-specific configurations
+[[sink.column-selectors]]
+matcher = ["sre_test.users"]
+columns = ["*"]
+
+[[sink.column-selectors]]
+matcher = ["sre_test.user_tokens"] 
+columns = ["*"]
+
+[[sink.column-selectors]]
+matcher = ["sre_test.test_data"]
+columns = ["*"]
+
+[[sink.column-selectors]]
+matcher = ["sre_test.activity_logs"]
+columns = ["*"]
